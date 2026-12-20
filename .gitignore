@@ -1,0 +1,11 @@
+kit.tar.gz
+*-kit/
+prompt.txt
+HANDOFF.md
+bundle*.tar.gz
+comp.json
+req.json
+titles.txt
+check.log
+bundle.log
+__pycache__/

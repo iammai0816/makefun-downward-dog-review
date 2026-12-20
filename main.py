@@ -9,7 +9,16 @@ LINE = (
 )
 
 
+def check_line(line: str) -> None:
+    """Enforce the gate: one line of 1 to 160 characters."""
+    assert 1 <= len(line) <= 160, len(line)
+    assert "\n" not in line
+    assert line.strip() == line
+    assert "downward dog" in line
+
+
 def main() -> None:
+    check_line(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(LINE + "\n")
